@@ -1,21 +1,5 @@
 <?php
-/*
- * GHI CHÚ CHO NGƯỜI ĐỌC
- * Trang chủ. Đọc món đang bán (dang_hoat_dong = 1) từ san_pham, nhóm món có ảnh (tối đa 5 nhóm),
- * 4 món mới nhất (theo mã giảm dần) và các khối giới thiệu. Dữ liệu lấy từ CSDL nên quản trị sửa là trang đổi theo.
- * Dùng: includes/giao_dien.php (khung giao diện), gd_the_mon() (thẻ món có nút Thêm vào giỏ).
- */
-/**
- * trangchu.php — Trang chủ KAMI247 (trang giới thiệu theo tasteskill 2.5.1, loại "product").
- *
- * Kế hoạch theo màn hình (1440x900):
- *   1  hero        hero--product: h1 + một dòng giá/phí giao + 2 nút; ảnh giỏ đồ ăn tràn ngang tới mép dưới
- *   3–4 nhom       moment photo-chapters (được chia): mỗi nhóm món một chương, một ảnh; 3 tới 5 chương
- *   1  mon-moi     4 món mới nhất lên kệ (thẻ món), link sang toàn bộ danh mục
- *   1  giao-nhan   dải màu thương hiệu (brand-band): phí giao, cách trả tiền, theo dõi đơn; một ảnh
- *   1  closing     close-word + footer-columns
- * Danh mục và món lấy từ CSDL: quản trị thêm, sửa, ngừng bán ở quanlysanpham.php là trang chủ đổi theo.
- */
+
 require_once __DIR__ . '/includes/giao_dien.php';
 
 $db = gd_db();
