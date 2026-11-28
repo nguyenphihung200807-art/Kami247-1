@@ -1,0 +1,215 @@
+/* CSS cho danhmuc.php (dùng chung màu với trangchu.css) */
+
+.thanh-danh-muc a.dang-chon {
+  color: #23583d;
+  font-weight: bold;
+  border-bottom: 2px solid #23583d;
+}
+
+.duong-dan {
+  margin: 22px 0 14px;
+  font-size: 12.5px;
+  color: #68775b;
+}
+.duong-dan a:hover {
+  text-decoration: underline;
+}
+.duong-dan span {
+  color: #253b2e;
+  font-weight: bold;
+}
+
+.banner-cua-hang {
+  padding: 26px 28px;
+  background-color: #edf1e3;
+}
+.banner-cua-hang h1 {
+  margin: 8px 0 6px;
+  font-size: 34px;
+  letter-spacing: -1px;
+}
+.banner-cua-hang p {
+  font-size: 13.5px;
+  color: #516247;
+}
+
+.tieu-de-khu-vuc {
+  margin: 30px 0 14px;
+}
+.tieu-de-khu-vuc h2 {
+  font-size: 26px;
+}
+.tieu-de-khu-vuc p {
+  font-size: 13px;
+  color: #68775b;
+}
+
+/* Nút chọn nhanh danh mục */
+.nut-danh-muc {
+  margin: 10px 0 6px;
+  overflow: hidden;
+}
+.nut-danh-muc a {
+  float: left;
+  margin: 0 8px 8px 0;
+  padding: 8px 14px;
+  border: 1px solid #c5d1b8;
+  border-radius: 999px;
+  background-color: #ffffff;
+  font-size: 13px;
+  color: #253b2e;
+}
+.nut-danh-muc a:hover {
+  background-color: #eef2e6;
+}
+.nut-danh-muc a.dang-chon {
+  background-color: #23583d;
+  border-color: #23583d;
+  color: #ffffff;
+}
+
+/* Tìm kiếm + sắp xếp */
+.bo-loc {
+  margin: 12px 0 22px;
+  padding: 14px 16px;
+  border: 1px solid #dde3d6;
+  background-color: #fbfcf9;
+  overflow: hidden;
+}
+.form-tim-kiem {
+  float: left;
+  display: flex;
+  gap: 8px;
+  width: 60%;
+  min-width: 260px;
+}
+.form-tim-kiem input[type="search"] {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #c5d1b8;
+  border-radius: 5px;
+  font-size: 13px;
+  font-family: Arial, sans-serif;
+}
+.form-tim-kiem .nut {
+  margin-top: 0;
+  padding: 8px 16px;
+  font-size: 13px;
+  cursor: pointer;
+}
+.form-sap-xep {
+  float: right;
+  font-size: 13px;
+  color: #516247;
+}
+.form-sap-xep select {
+  margin-left: 6px;
+  padding: 8px 10px;
+  border: 1px solid #c5d1b8;
+  border-radius: 5px;
+  background-color: #ffffff;
+  font-size: 13px;
+}
+
+/* Lưới sản phẩm */
+.luoi-san-pham {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 36px;
+}
+.luoi-san-pham .the-san-pham {
+  margin: 0;
+}
+.anh-san-pham img {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.thong-tin-san-pham {
+  padding: 16px 18px 18px;
+}
+.nhan-danh-muc {
+  margin-bottom: 4px;
+  font-size: 11px;
+  color: #718065;
+}
+.thong-tin-san-pham h3 {
+  min-height: 44px;
+  margin-bottom: 6px;
+  font-size: 18px;
+}
+.thong-tin-san-pham .quy-cach {
+  margin-bottom: 8px;
+}
+.gia-san-pham {
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: -0.5px;
+}
+.tinh-trang {
+  margin: 6px 0 12px;
+  font-size: 12px;
+}
+.tinh-trang.con-hang {
+  color: #23583d;
+}
+.tinh-trang.tam-het {
+  color: #b0463f;
+}
+
+.hanh-dong-san-pham {
+  padding-top: 12px;
+  border-top: 1px solid #e6eadf;
+}
+.nut-mua {
+  width: 100%;
+  padding: 10px 6px;
+  border: 1px solid #23583d;
+  border-radius: 5px;
+  background-color: #23583d;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  cursor: pointer;
+}
+.nut-mua:hover {
+  background-color: #183f2b;
+}
+.nut-mua.het-hang {
+  background-color: #eceee8;
+  border-color: #d3d8cc;
+  color: #8a9780;
+  cursor: not-allowed;
+}
+
+.khong-co-san-pham {
+  margin: 20px 0 40px;
+  padding: 40px 20px;
+  text-align: center;
+  background-color: #f4f7ef;
+  border: 1px dashed #c5d1b8;
+}
+.khong-co-san-pham h3 {
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+.khong-co-san-pham p {
+  margin-bottom: 16px;
+  font-size: 13.5px;
+  color: #68775b;
+}
+
+@media (max-width: 820px) {
+  .form-tim-kiem,
+  .form-sap-xep {
+    float: none;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  .banner-cua-hang h1 {
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,12 @@
+# Cache va anh kiem thu giao dien cuc bo
+.taste-skill/
+
+# Cau hinh ma moi quan tri (chi giu cuc bo, khong day len repo cong khai)
+includes/quantri_cauhinh.php
+
+# File moi truong va file he thong
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

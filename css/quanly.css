@@ -1,0 +1,206 @@
+/* Các trang quản lý thật (sản phẩm, đơn hàng, người dùng): bổ sung cho quantri.css. */
+
+/* Thông báo sau khi thao tác */
+.thong-bao-qt {
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border: 1px solid #d6e9c6;
+  background-color: #dff0d8;
+  color: #3c763d;
+  font-size: 14px;
+}
+.thong-bao-qt.loi {
+  border-color: #ebccd1;
+  background-color: #f2dede;
+  color: #a94442;
+}
+.thong-bao-qt ul {
+  margin: 6px 0 0 18px;
+  padding: 0;
+}
+
+/* Thanh lọc / tìm kiếm */
+.bo-loc-qt {
+  margin: 0 0 18px;
+  padding: 14px 14px 4px;
+  background-color: #f6f8f1;
+  border: 1px solid #e0e6d6;
+}
+.bo-loc-qt .o-loc {
+  display: inline-block;
+  vertical-align: top;
+  width: 200px;
+  max-width: 100%;
+  margin: 0 12px 10px 0;
+}
+.bo-loc-qt .o-loc.rong {
+  width: 260px;
+}
+.bo-loc-qt label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.bo-loc-qt .o-nhap {
+  width: 92%;
+  padding: 9px 3%;
+  font-size: 14px;
+}
+.bo-loc-qt select {
+  width: 100%;
+  padding: 9px 3%;
+}
+.bo-loc-qt .nut,
+.bo-loc-qt .nut-phu {
+  margin-top: 0;
+  padding: 10px 16px;
+}
+
+/* Nút nhỏ trong bảng */
+.nut-nho {
+  display: inline-block;
+  margin: 2px 4px 2px 0;
+  padding: 6px 10px;
+  border: 1px solid #c5d1b8;
+  background-color: #ffffff;
+  color: #23583d;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.nut-nho:hover {
+  background-color: #edf1e5;
+  text-decoration: none;
+}
+.nut-nho.nguy-hiem {
+  border-color: #e0b4b4;
+  color: #a94442;
+}
+.nut-nho.nguy-hiem:hover {
+  background-color: #f9e6e6;
+}
+.hanh-dong-qt form {
+  display: inline;
+  margin: 0;
+}
+.hanh-dong-qt {
+  white-space: nowrap;
+}
+
+/* Nhãn trạng thái bổ sung (nền .nhan, .dang-giao, .da-giao có sẵn trong site.css) */
+.nhan.cho-xac-nhan,
+.nhan.chua-thanh-toan {
+  background-color: #eceff3;
+  color: #4a5568;
+}
+.nhan.da-xac-nhan {
+  background-color: #e2ecf8;
+  color: #2b4f7c;
+}
+.nhan.dang-dong-goi {
+  background-color: #efe7f8;
+  color: #58407a;
+}
+.nhan.da-huy,
+.nhan.khoa,
+.nhan.het-hang {
+  background-color: #f7dcdc;
+  color: #8a2c2c;
+}
+.nhan.da-thanh-toan,
+.nhan.hoat-dong,
+.nhan.dang-ban {
+  background-color: #e5efdd;
+  color: #3d612c;
+}
+.nhan.da-hoan-tien,
+.nhan.ngung-ban {
+  background-color: #fff0d4;
+  color: #775018;
+}
+.nhan.quan-tri {
+  background-color: #23583d;
+  color: #ffffff;
+}
+
+/* Phân trang */
+.phan-trang {
+  margin: 18px 0 0;
+}
+.phan-trang a,
+.phan-trang span {
+  display: inline-block;
+  min-width: 18px;
+  margin: 0 4px 4px 0;
+  padding: 6px 11px;
+  border: 1px solid #c5d1b8;
+  background-color: #ffffff;
+  font-size: 13px;
+  text-align: center;
+}
+.phan-trang span.hien-tai {
+  border-color: #23583d;
+  background-color: #23583d;
+  color: #ffffff;
+}
+.phan-trang span.cach {
+  border-color: transparent;
+  background-color: transparent;
+}
+
+/* Chi tiết (đơn hàng, người dùng) */
+.cap-thong-tin p {
+  margin: 0 0 8px;
+  font-size: 14px;
+}
+.cap-thong-tin strong {
+  display: inline-block;
+  min-width: 150px;
+  color: #526843;
+  font-weight: bold;
+}
+.hai-cot-qt .cot-qt {
+  float: left;
+  width: 47%;
+  margin-right: 3%;
+  min-width: 260px;
+  max-width: 100%;
+}
+.anh-xem-truoc {
+  display: block;
+  width: 90px;
+  margin: 0 0 8px;
+  border: 1px solid #dce2d6;
+}
+.ghi-chu-nho {
+  margin: 4px 0 0;
+  color: #687661;
+  font-size: 12px;
+}
+.truong .nhom-ngang label {
+  display: inline;
+  margin-right: 14px;
+  font-weight: normal;
+}
+/* Ô sửa tên ngay trong bảng (quản lý danh mục) */
+.form-dong {
+  margin: 0;
+  white-space: nowrap;
+}
+.o-nhap-dong {
+  display: inline-block;
+  width: 62%;
+  min-width: 160px;
+  padding: 8px 2%;
+  font-size: 14px;
+}
+.an-nhan {
+  position: absolute;
+  left: -9999px;
+}
+.rong-hoan-toan {
+  width: 100%;
+  max-width: 100%;
+}

@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quản lý sản phẩm - KAMI247</title>
+    <link rel="stylesheet" href="../css/site.css">
+    <link rel="stylesheet" href="../css/quantri.css">
+  </head>
+  <body>
+    <div class="thanh-thong-bao">
+      <div class="khung">Một chút ngon lành mỗi ngày
+        <div class="ngat-dong"></div>
+      </div>
+    </div>
+    <div class="dau-trang">
+      <div class="khung">
+        <a class="thuong-hieu" href="trangchu.html">kami<span>247</span><small>TIỆM NHỎ CỦA BẠN</small></a>
+        <div class="lien-ket-dau"><a href="trangchu.html#san-pham">Khám phá cửa hàng</a><a href="dangnhap.html">Đăng nhập</a><a class="gio-hang" href="dathang.html#gio-hang">Giỏ hàng mẫu · 3</a>
+        </div>
+        <div class="ngat-dong"></div>
+      </div>
+    </div>
+    <div id="noi-dung" class="khung">
+      <div class="tieu-de-trang">
+        <p class="dong-nho">KAMI247 / QUẢN TRỊ CỬA HÀNG</p>
+        <h1>Quản lý sản phẩm</h1>
+        <p>Danh sách sản phẩm và biểu mẫu thêm, sửa thông tin.</p>
+      </div>
+      <p class="ghi-chu">Giao diện quản trị minh họa. Thao tác lưu và phân quyền chưa được kết nối.</p>
+      <div class="cot-menu" id="dieu-huong">
+        <div class="menu-quan-tri">
+          <p class="chu-viet-tat">QT</p>
+          <h2>Quản trị viên mẫu</h2>
+          <p>quantri_mau</p><p class="nhan">Quản trị viên</p>
+          <a href="quantri.html">Hồ sơ cá nhân</a>
+          <a class="dang-chon" href="quanlysanpham.html">Quản lý sản phẩm</a>
+          <a href="quanlydonhang.html">Quản lý đơn hàng</a>
+          <a href="quanlynguoidung.html">Quản lý người dùng</a>
+          <a href="trangchu.html">&larr; Về cửa hàng</a>
+          <a href="dangnhap.html">Về trang đăng nhập</a>
+        </div>
+      </div>
+      <div class="cot-quan-tri">
+        <div id="san-pham">
+
+        
+        <div class="thong-ke">
+          <div class="o-thong-ke">
+            <p>Sản phẩm mẫu</p><strong>15</strong>
+          </div>
+          <div class="o-thong-ke">
+            <p>Danh mục</p><strong>5</strong>
+          </div>
+          <div class="o-thong-ke">
+            <p>Đang còn hàng</p><strong>0</strong>
+          </div>
+          <div class="ngat-dong"></div>
+        </div>
+        <div class="hop" id="sp-danh-sach">
+          <div class="dau-hop">
+            <h2>Danh sách sản phẩm</h2><a class="nut" href="#sp-them-san-pham">+ Thêm sản phẩm</a>
+            <div class="ngat-dong"></div>
+          </div>
+          <div class="cuon-bang">
+            <table>
+              <caption>15 sản phẩm mẫu</caption>
+              <thead>
+                <tr>
+                  <th>Sản phẩm</th>
+                  <th>Danh mục</th>
+                  <th>Giá bán</th>
+                  <th>Tồn kho</th>
+                  <th>Thông tin</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <div class="san-pham-bang"><img src="../assets/anh-web/mi-nuoc.jpg" alt="Ảnh minh họa Mì &amp; đồ ăn liền">
+                      <div><strong>Mì cay hải sản</strong><small>DEMO-001</small>
+                      </div>
+                      <div class="ngat-dong"></div>
+                    </div></td>
+                  <td>Mì &amp; đồ ăn liền</td>
+                  <td class="tien">12.000 ₫</td>
+                  <td>0</td>
+                  <td><a href="#sp-sua-san-pham">Sửa mẫu</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="san-pham-bang"><img src="../assets/anh-web/mi-tron.jpg" alt="Ảnh minh họa Mì &amp; đồ ăn liền">
+                      <div><strong>Mì trộn tương đen</strong><small>DEMO-002</small>
+                      </div>
+                      <div class="ngat-dong"></div>
+                    </div></td>
+                  <td>Mì &amp; đồ ăn liền</td>
+                  <td class="tien">18.000 ₫</td>
+                  <td>0</td>
+                  <td><a href="trangchu.html#mi-tron-tuong-den">Xem món</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="san-pham-bang"><img src="../assets/anh-web/mi-nuoc.jpg" alt="Ảnh minh họa Mì &amp; đồ ăn liền">
+                      <div><strong>Mì ly vị nấm</strong><small>DEMO-003</small>
+                      </div>
+                      <div class="ngat-dong"></div>
+                    </div></td>
+                  <td>Mì &amp; đồ ăn liền</td>
+                  <td class="tien">16.000 ₫</td>
+                  <td>0</td>
+                  <td><a href="trangchu.html#mi-ly-nam">Xem món</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="san-pham-bang"><img src="../assets/anh-web/tra-dao.jpg" alt="Ảnh minh họa Nước giải khát">
+                      <div><strong>Trà đào thanh mát</strong><small>DEMO-004</small>
+                      </div>
+                      <div class="ngat-dong"></div>
+                    </div></td>
+                  <td>Nước giải khát</td>
+                  <td class="tien">15.000 ₫</td>
+                  <td>0</td>
+                  <td><a href="trangchu.html#tra-dao">Xem món</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="san-pham-bang"><img src="../assets/anh-web/tra-xanh.jpg" alt="Ảnh minh họa Nước giải khát">
+                      <div><strong>Trà xanh nguyên vị</strong><small>DEMO-005</small>
+                      </div>
+                      <div class="ngat-dong"></div>
+                    </div></td>
+                  <td>Nước giải khát</td>
+                  <td class="tien">13.000 ₫</td>
+                  <td>0</td>
+                  <td><a href="trangchu.html#tra-xanh">Xem món</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="san-pham-bang"><img src="../assets/anh-web/nuoc-chanh.jpg" alt="Ảnh minh họa Nước giải khát">
+                      <div><strong>Nước chanh tươi</strong><small>DEMO-006</small>
+                      </div>
+                      <div class="ngat-dong"></div>
+                    </div></td>
+                  <td>Nước giải khát</td>
+                  <td class="tien">14.000 ₫</td>
+                  <td>0</td>
+                  <td><a href="trangchu.html#nuoc-chanh">Xem món</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="san-pham-bang"><img src="../assets/anh-web/com-nam.jpg" alt="Ảnh minh họa Cơm &amp; đồ ăn nóng">
+                      <div><strong>Cơm nắm cá ngừ</strong><small>DEMO-007</small>
+                      </div>
+                      <div class="ngat-dong"></div>
+                    </div></td>
+                  <td>Cơm &amp; đồ ăn nóng</td>
+                  <td class="tien">22.000 ₫</td>
+                  <td>0</td>
+                  <td><a href="trangchu.html#com-nam-ca-ngu">Xem món</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="san-pham-bang"><img src="../assets/anh-web/com-nam.jpg" alt="Ảnh minh họa Cơm &amp; đồ ăn nóng">
+                      <div><strong>Cơm nắm gà teriyaki</strong><small>DEMO-008</small>
+                      </div>
+                      <div class="ngat-dong"></div>
+                    </div></td>
+                  <td>Cơm &amp; đồ ăn nóng</td>
+                  <td class="tien">24.000 ₫</td>
+                  <td>0</td>
+                  <td><a href="trangchu.html#com-nam-ga">Xem món</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="san-pham-bang"><img src="../assets/anh-web/com-nam.jpg" alt="Ảnh minh họa Cơm &amp; đồ ăn nóng">
+                      <div><strong>Cơm nắm nấm mè</strong><small>DEMO-009</small>
+                      </div>
+                      <div class="ngat-dong"></div>
+                    </div></td>
+                  <td>Cơm &amp; đồ ăn nóng</td>
+                  <td class="tien">20.000 ₫</td>
+                  <td>0</td>
+                  <td><a href="trangchu.html#com-nam-nam">Xem món</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="san-pham-bang"><img src="../assets/anh-web/snack.jpg" alt="Ảnh minh họa Snack &amp; bánh kẹo">
+                      <div><strong>Snack khoai tây</strong><small>DEMO-010</small>
+                      </div>
+                      <div class="ngat-dong"></div>
+                    </div></td>
+                  <td>Snack &amp; bánh kẹo</td>
+                  <td class="tien">17.000 ₫</td>
+                  <td>0</td>
+                  <td><a href="trangchu.html#snack-khoai-tay">Xem món</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="san-pham-bang"><img src="../assets/anh-web/snack.jpg" alt="Ảnh minh họa Snack &amp; bánh kẹo">
+                      <div><strong>Snack rong biển</strong><small>DEMO-011</small>
+                      </div>
+                      <div class="ngat-dong"></div>
+                    </div></td>
+                  <td>Snack &amp; bánh kẹo</td>
+                  <td class="tien">19.000 ₫</td>
+                  <td>0</td>
+                  <td><a href="trangchu.html#snack-rong-bien">Xem món</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="san-pham-bang"><img src="../assets/anh-web/banh-quy.jpg" alt="Ảnh minh họa Snack &amp; bánh kẹo">
+                      <div><strong>Bánh quy cacao</strong><small>DEMO-012</small>
+                      </div>
+                      <div class="ngat-dong"></div>
+                    </div></td>
+                  <td>Snack &amp; bánh kẹo</td>
+                  <td class="tien">23.000 ₫</td>
+                  <td>0</td>
+                  <td><a href="trangchu.html#banh-quy-cacao">Xem món</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="san-pham-bang"><img src="../assets/anh-web/kem.jpg" alt="Ảnh minh họa Kem mát lạnh">
+                      <div><strong>Kem que vị dâu</strong><small>DEMO-013</small>
+                      </div>
+                      <div class="ngat-dong"></div>
+                    </div></td>
+                  <td>Kem mát lạnh</td>
+                  <td class="tien">15.000 ₫</td>
+                  <td>0</td>
+                  <td><a href="trangchu.html#kem-dau">Xem món</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="san-pham-bang"><img src="../assets/anh-web/kem.jpg" alt="Ảnh minh họa Kem mát lạnh">
+                      <div><strong>Kem que matcha</strong><small>DEMO-014</small>
+                      </div>
+                      <div class="ngat-dong"></div>
+                    </div></td>
+                  <td>Kem mát lạnh</td>
+                  <td class="tien">18.000 ₫</td>
+                  <td>0</td>
+                  <td><a href="trangchu.html#kem-matcha">Xem món</a></td>
+                </tr>
+                <tr>
+                  <td>
+                    <div class="san-pham-bang"><img src="../assets/anh-web/kem-socola.jpg" alt="Ảnh minh họa Kem mát lạnh">
+                      <div><strong>Kem que sô-cô-la</strong><small>DEMO-015</small>
+                      </div>
+                      <div class="ngat-dong"></div>
+                    </div></td>
+                  <td>Kem mát lạnh</td>
+                  <td class="tien">19.000 ₫</td>
+                  <td>0</td>
+                  <td><a href="trangchu.html#kem-socola">Xem món</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="hop" id="sp-them-san-pham">
+          <p class="dong-nho">THÔNG TIN SẢN PHẨM</p>
+          <h2>Thêm sản phẩm</h2>
+          <form action="#sp-them-san-pham" method="post" enctype="multipart/form-data">
+            <div class="truong"><label for="sp-them-ma-hang">Mã hàng (SKU)</label><input class="o-nhap" id="sp-them-ma-hang" name="ma_hang" type="text" maxlength="64" value=""></div>
+
+            <div class="truong"><label for="sp-them-duong-dan">Đường dẫn sản phẩm</label><input class="o-nhap" id="sp-them-duong-dan" name="duong_dan" type="text" maxlength="150" value=""></div>
+<p class="ghi-chu">Mã hàng và đường dẫn không được trùng. Đường dẫn dùng chữ thường không dấu, số và dấu gạch ngang. Giá và tồn kho là số nguyên không âm.</p>
+            <div class="truong">
+              <label for="sp-them-ten">Tên sản phẩm</label>
+              <input class="o-nhap" id="sp-them-ten" type="text" value="" maxlength="200" autocomplete="off" name="ten">
+            </div>
+            <div class="truong"><label for="sp-them-danh-muc">Danh mục</label><select id="sp-them-danh-muc" name="ma_danh_muc"><option value="1">Mì &amp; đồ ăn liền</option><option value="2">Nước giải khát</option><option value="3">Cơm &amp; đồ ăn nóng</option><option value="4">Snack &amp; bánh kẹo</option><option value="5">Kem mát lạnh</option></select>
+            </div>
+            <div class="truong">
+              <label for="sp-them-gia">Giá bán (VND)</label>
+              <input class="o-nhap" id="sp-them-gia" type="text" value="" maxlength="12" autocomplete="off" name="gia_ban">
+            </div>
+            <div class="truong">
+              <label for="sp-them-ton">Số lượng tồn kho</label>
+              <input class="o-nhap" id="sp-them-ton" type="text" value="" maxlength="10" autocomplete="off" name="so_luong_ton">
+            </div>
+            <div class="truong">
+              <label for="sp-them-quy-cach">Quy cách</label>
+              <input class="o-nhap" id="sp-them-quy-cach" type="text" value="" maxlength="60" autocomplete="off" name="quy_cach">
+            </div>
+            <div class="truong"><label for="sp-them-mo-ta">Mô tả sản phẩm</label><textarea id="sp-them-mo-ta" rows="4" cols="30" name="mo_ta"></textarea>
+            </div>
+            <div class="truong"><label for="sp-them-anh">Ảnh sản phẩm</label><input class="tep-anh" id="sp-them-anh" type="file" name="tep_anh">
+            </div>
+            <div class="truong"><label for="sp-them-hoat-dong">Trạng thái bán</label><select id="sp-them-hoat-dong" name="dang_hoat_dong"><option value="1">Đang bán</option><option value="0">Ngừng bán</option></select></div>
+<input class="nut nut-tat" type="button" value="Thêm sản phẩm" disabled title="Bản giao diện tĩnh, chưa xử lý dữ liệu"> <input class="nut-phu" type="reset" value="Nhập lại">
+          </form>
+        </div>
+        <div class="hop" id="sp-sua-san-pham">
+          <p class="dong-nho">THÔNG TIN SẢN PHẨM</p>
+          <h2>Sửa mì cay hải sản</h2>
+          <form action="#sp-sua-san-pham" method="post" enctype="multipart/form-data">
+            <div class="truong"><label for="sp-sua-ma-hang">Mã hàng (SKU)</label><input class="o-nhap" id="sp-sua-ma-hang" name="ma_hang" type="text" maxlength="64" value="DEMO-001"></div>
+
+            <div class="truong"><label for="sp-sua-duong-dan">Đường dẫn sản phẩm</label><input class="o-nhap" id="sp-sua-duong-dan" name="duong_dan" type="text" maxlength="150" value="mi-cay-hai-san"></div>
+<p class="ghi-chu">Mã hàng và đường dẫn không được trùng. Đường dẫn dùng chữ thường không dấu, số và dấu gạch ngang. Giá và tồn kho là số nguyên không âm.</p>
+            <div class="truong">
+              <label for="sp-sua-ten">Tên sản phẩm</label>
+              <input class="o-nhap" id="sp-sua-ten" type="text" value="Mì cay hải sản" maxlength="200" autocomplete="off" name="ten">
+            </div>
+            <div class="truong"><label for="sp-sua-danh-muc">Danh mục</label><select id="sp-sua-danh-muc" name="ma_danh_muc"><option value="1">Mì &amp; đồ ăn liền</option><option value="2">Nước giải khát</option><option value="3">Cơm &amp; đồ ăn nóng</option><option value="4">Snack &amp; bánh kẹo</option><option value="5">Kem mát lạnh</option></select>
+            </div>
+            <div class="truong">
+              <label for="sp-sua-gia">Giá bán (VND)</label>
+              <input class="o-nhap" id="sp-sua-gia" type="text" value="12000" maxlength="12" autocomplete="off" name="gia_ban">
+            </div>
+            <div class="truong">
+              <label for="sp-sua-ton">Số lượng tồn kho</label>
+              <input class="o-nhap" id="sp-sua-ton" type="text" value="0" maxlength="10" autocomplete="off" name="so_luong_ton">
+            </div>
+            <div class="truong">
+              <label for="sp-sua-quy-cach">Quy cách</label>
+              <input class="o-nhap" id="sp-sua-quy-cach" type="text" value="Gói 75 g" maxlength="60" autocomplete="off" name="quy_cach">
+            </div>
+            <div class="truong"><label for="sp-sua-mo-ta">Mô tả sản phẩm</label><textarea id="sp-sua-mo-ta" rows="4" cols="30" name="mo_ta"></textarea>
+            </div>
+            <div class="truong"><label for="sp-sua-anh">Ảnh sản phẩm</label><input class="tep-anh" id="sp-sua-anh" type="file" name="tep_anh">
+            </div>
+            <div class="truong"><label for="sp-sua-hoat-dong">Trạng thái bán</label><select id="sp-sua-hoat-dong" name="dang_hoat_dong"><option value="1">Đang bán</option><option value="0">Ngừng bán</option></select></div>
+<input class="nut nut-tat" type="button" value="Lưu thay đổi" disabled title="Bản giao diện tĩnh, chưa xử lý dữ liệu"> <input class="nut-phu" type="reset" value="Nhập lại">
+          </form>
+        </div>
+      
+        </div>
+      </div>
+      <div class="ngat-dong"></div>
+    </div>
+    <div class="chan-trang">
+      <div class="khung">
+        <div class="cot-chan">
+          <p class="ten-chan">kami247</p>
+          <p>Món quen, vị mới.<br>Một góc nhỏ cho những điều ngon lành.</p>
+        </div>
+        <div class="cot-chan">
+          <h2>Khám phá</h2><a href="trangchu.html#san-pham">Danh mục sản phẩm</a><a href="dathang.html">Giỏ hàng & đặt hàng</a><a href="taikhoan.html">Hồ sơ người dùng</a>
+        </div>
+        <div class="cot-chan">
+          <h2>KAMI247</h2><a href="dangnhap.html">Đăng nhập</a><a href="dangky.html">Tạo tài khoản</a><a href="quantri.html">Hồ sơ quản trị viên</a>
+        </div>
+        <div class="ngat-dong"></div>
+        <div class="dong-ban-quyen">
+          <p>KAMI247 · Bài thực hành HTML & CSS</p>
+          <p>Sản phẩm, giá và đơn hàng là dữ liệu minh họa. Ảnh chụp từ <a href="https://unsplash.com">Unsplash</a>, dùng minh họa nhóm món ăn.</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
